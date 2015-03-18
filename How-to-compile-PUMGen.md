@@ -12,7 +12,7 @@ http://www.hdfgroup.org/HDF5/release/obtainsrc.html
 ## netCDF
 http://www.unidata.ucar.edu/downloads/netcdf/index.jsp (NetCDF-C Releases)
 
-    CPPFLAGS="--I/path/to/hdf5/include" CC=mpicc LDFLAGS=-L/path/to/hdf5/lib LIBS=-ldl ./configure --disable-shared --prefix=/path/to/netcdf
+    CPPFLAGS=-I/path/to/hdf5/include CC=mpicc LDFLAGS=-L/path/to/hdf5/lib LIBS=-ldl ./configure --disable-shared --prefix=/path/to/netcdf
     make
     make install
 
