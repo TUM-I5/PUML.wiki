@@ -50,7 +50,7 @@ Extract all packages into a single directory and compile MPI wrapper for your MP
 
     cd code/PartitionWrapper
     cp Makefile.custom Makefile
-    # Edit the Makefile and change PQUAL, CC and CXX to match your system (use 'which mpicc' and 'which mpicxx')
+    # Edit the Makefile and change PQUAL, CC and CXX to match your system
     make PARALLEL=mpi
     cp lib/libSimPartitionWrapper-*.a ../../lib/x64_rhel5_gcc41/
 
