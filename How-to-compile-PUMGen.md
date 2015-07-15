@@ -50,8 +50,8 @@ Extract all packages into a single directory and compile MPI wrapper for your MP
 
     cd code/PartitionWrapper
     cp Makefile.custom Makefile
-    # Edit the Makefile and change PQUAL, CC and CXX to match your system
-    make parallel=mpi
+    # Edit the Makefile and change PQUAL, CC and CXX to match your system (use 'which mpicc' and 'which mpicxx')
+    make PARALLEL=mpi
     cp lib/libSimPartitionWrapper-*.a ../../lib/x64_rhel5_gcc41/
 
 To combine PUMGen and Simmetrix, you need PUMI with Simmetrix support: https://github.com/SCOREC/core-sim/
