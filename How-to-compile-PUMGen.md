@@ -54,11 +54,7 @@ Extract all packages into a single directory and compile MPI wrapper for your MP
     make PARALLEL=mpi
     cp lib/libSimPartitionWrapper-*.a ../../lib/x64_rhel5_gcc41/
 
-To combine PUMGen and Simmetrix, you need PUMI with Simmetrix support: https://github.com/SCOREC/core-sim/
-
-This is a private repository but you can ask to Dan Ibanez or Cameron Smith to get access (https://github.com/SCOREC/core/blob/master/README.md) if you have a Github Account.
-
-To compile PUMI with Simmetrix support you can use the instruction above but replace the cmake command with:
+To combine PUMGen and Simmetrix, you need PUMI with Simmetrix support. Configure PUMI with the following flags:
 
     cmake .. \
       -DCMAKE_C_COMPILER="`which mpicc`" \
@@ -66,6 +62,7 @@ To compile PUMI with Simmetrix support you can use the instruction above but rep
       -DCMAKE_C_FLAGS="-O2 -g -Wall" \
       -DCMAKE_CXX_FLAGS="-O2 -g -Wall" \
       -DENABLE_THREADS=OFF \
+      -DENABLE_SIMMETRIX=ON \
       -DSIM_MPI="<mpi-name>" \
       -DSIMMETRIX_LIB_DIR="/path/to/simmetrix/lib/x64_rhel5_gcc41/" \
       -DENABLE_ZOLTAN=OFF \
