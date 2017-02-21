@@ -36,9 +36,7 @@ https://github.com/SCOREC/core
       -DCMAKE_C_COMPILER="`which mpicc`" \
       -DCMAKE_CXX_COMPILER="`which mpicxx`" \
       -DCMAKE_C_FLAGS="-O2 -g -Wall" \
-      -DCMAKE_CXX_FLAGS="-O2 -g -Wall" \
-      -DENABLE_THREADS=OFF \
-      -DENABLE_ZOLTAN=OFF
+      -DCMAKE_CXX_FLAGS="-O2 -g -Wall"
       -DCMAKE_INSTALL_PREFIX="/path/to/pumi" 
     make
     make install
@@ -64,7 +62,7 @@ To combine PUMGen and Simmetrix, you need PUMI with Simmetrix support. If you ar
       -DENABLE_SIMMETRIX=ON \
       -DSIM_MPI="<mpi-name>" \
       -DSIMMETRIX_LIB_DIR="/path/to/simmetrix/lib/x64_rhel6_gcc44" \
-      -DSIMMETRIX_INCLUDE_DIR="/path/to/simmetrix/include"
+      -DSIMMETRIX_INCLUDE_DIR="/path/to/simmetrix/include" \
       -DCMAKE_INSTALL_PREFIX="/path/to/pumi" 
 
 Where `<mpi-name>` is the name us set `PQUAL` to in the Simmetrix Makefile.
