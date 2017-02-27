@@ -36,7 +36,7 @@ https://github.com/SCOREC/core
       -DCMAKE_C_COMPILER="`which mpicc`" \
       -DCMAKE_CXX_COMPILER="`which mpicxx`" \
       -DCMAKE_C_FLAGS="-O2 -g -Wall" \
-      -DCMAKE_CXX_FLAGS="-O2 -g -Wall"
+      -DCMAKE_CXX_FLAGS="-O2 -g -Wall" \
       -DCMAKE_INSTALL_PREFIX="/path/to/pumi" 
     make
     make install
